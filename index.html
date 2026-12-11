@@ -1,35 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rich Nelson Music</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#121212;
+    color:white;
+    margin:0;
+}
+
+header{
+    background:#1DB954;
+    text-align:center;
+    padding:20px;
+}
+
+.music{
+    max-width:700px;
+    margin:20px auto;
+    background:#222;
+    padding:20px;
+    border-radius:10px;
+}
+
+button{
+    background:#1DB954;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+}
+textarea{
+    width:100%;
+    height:80px;
+}
+</style>
 </head>
+
 <body>
 
+<header>
 <h1>🎵 Rich Nelson Music</h1>
+<p>Ouça, descarregue, avalie e comente músicas</p>
+</header>
 
-<p>Bem-vindo à plataforma de música.</p>
-
+<div class="music">
 <h2>Música de Exemplo</h2>
+<p>Artista: Rich Nelson</p>
 
 <audio controls>
-  <source src="musica.mp3" type="audio/mpeg">
+<source src="musica.mp3" type="audio/mpeg">
 </audio>
 
 <br><br>
 
-<a href="musica.mp3" download>
-  <button>Download</button>
-</a>
+<button>⬇ Download</button>
 
 <h3>Avaliação</h3>
 <p>⭐⭐⭐⭐⭐</p>
 
 <h3>Comentários</h3>
-<textarea rows="5" cols="40"></textarea>
+<textarea placeholder="Escreva um comentário"></textarea>
 <br><br>
 
 <button>Enviar Comentário</button>
+</div>
 
 </body>
 </html>
